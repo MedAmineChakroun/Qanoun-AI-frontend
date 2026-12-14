@@ -1,0 +1,62 @@
+[
+  {
+    "exemple": true,
+    "code": "Code du travail",
+    "livre": "Livre I",
+    "titre": "Du contrat de travail",
+    "article_num": "5",
+    "texte_fr": "[Exemple] Texte de l’article à remplacer par le texte officiel collecté sur diwan.tn.",
+    "texte_ar": "[مثال] نص الفصل يُستبدل بالنص الرسمي المجمَّع.",
+    "statut": "en_vigueur",
+    "date_vigueur": "",
+    "source_url": ""
+  },
+  {
+    "exemple": true,
+    "code": "Code du travail",
+    "livre": "Livre I",
+    "titre": "Du contrat de travail",
+    "article_num": "6",
+    "texte_fr": "[Exemple] Deuxième article de démonstration, utile pour tester la recherche par numéro d’article.",
+    "texte_ar": "[مثال] فصل ثانٍ للتجربة، مفيد لاختبار البحث برقم الفصل.",
+    "statut": "en_vigueur",
+    "date_vigueur": "",
+    "source_url": ""
+  },
+  {
+    "exemple": true,
+    "code": "Code du travail",
+    "livre": "Livre II",
+    "titre": "Dispositions générales (exemple)",
+    "article_num": "12",
+    "texte_fr": "[Exemple] Article de démonstration marqué comme abrogé, pour tester l’affichage du statut.",
+    "texte_ar": "[مثال] فصل للتجربة معلَّم كملغى لاختبار عرض الحالة.",
+    "statut": "abroge",
+    "date_vigueur": "2000-01-01",
+    "source_url": ""
+  },
+  {
+    "exemple": true,
+    "code": "Code pénal",
+    "livre": "Livre I",
+    "titre": "Dispositions générales (exemple)",
+    "article_num": "1",
+    "texte_fr": "[Exemple] Texte de démonstration du Code pénal, à remplacer par les données collectées.",
+    "texte_ar": "[مثال] نص تجريبي للمجلة الجزائية يُستبدل بالبيانات المجمَّعة.",
+    "statut": "en_vigueur",
+    "date_vigueur": "",
+    "source_url": ""
+  },
+  {
+    "exemple": true,
+    "code": "Code de commerce",
+    "livre": "Livre I",
+    "titre": "Dispositions générales (exemple)",
+    "article_num": "1",
+    "texte_fr": "[Exemple] Texte de démonstration du Code de commerce, à remplacer par les données collectées.",
+    "texte_ar": "",
+    "statut": "en_vigueur",
+    "date_vigueur": "",
+    "source_url": ""
+  }
+]
